@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'" />
+    <link rel="icon" href="data:," />
+    <title>Trends · Agent Console Demo</title>
+    <link rel="stylesheet" href="./assets/console.css?v=b0ace7fe9c908606" />
+    <script defer src="./assets/console.js?v=b0ace7fe9c908606"></script>
+  </head>
+  <body>
+    <div id="trends-console">
+      <p class="tc-preview-banner">Demonstration -- Not Actual Data</p>
+      <header class="tc-top">
+        <div class="tc-brand">
+          <span class="tc-monogram" aria-hidden="true">T<span>.</span></span
+          ><strong>Trends</strong><span>/</span>Agent Console
+        </div>
+        <span id="mode"></span>
+      </header>
+      <nav class="tc-nav" id="nav" aria-label="Status Pages"></nav>
+      <main id="tc-main"><p>Loading the sample snapshot…</p></main>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <footer class="tc-footer">
+        <span id="release"></span><span>Pacific Time</span>
+      </footer>
+    </div>
+  </body>
+</html>
